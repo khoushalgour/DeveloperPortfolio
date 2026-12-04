@@ -1,6 +1,6 @@
 # Khushal Gaur — Developer Ecosystem Portfolio
 
-**B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2024–2028**
+**B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2026–2030**
 
 This repository brings together my first-year computer science lab work and professional development portfolio.
 
@@ -12,10 +12,10 @@ This repository brings together my first-year computer science lab work and prof
 - [Screenshots](./Screenshots/) — evidence of profile setup and project work
 
 ## Portfolio website
-After publishing GitHub Pages, add the live URL here.
+[Visit My Portfolio Website](https://khoushalgour.github.io/DeveloperPortfolio/)
 
 ## Profiles
 - GitHub: `https://github.com/khoushalgour`
 - LinkedIn: `https://www.linkedin.com/in/khoushal-gour-32330a319`
 
-> Replace the profile placeholders with your actual public profile URLs. Add only work you have completed and can explain.
+
