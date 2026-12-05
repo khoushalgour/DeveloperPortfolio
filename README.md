@@ -54,3 +54,24 @@ Replace `YOUR-USERNAME` with your actual GitHub username.
 
 ## Before submission
 Replace all resume placeholders with accurate details, run the scripts on your computer, capture real screenshots listed in `Screenshots/screenshot_checklist.md`, and verify that the public repository is accessible. No account screenshots or system outputs have been fabricated.
+# Khushal Gaur — Developer Ecosystem Portfolio
+
+**B.Tech CSE Student | K.R. Mangalam University, Gurugram | Batch 2026–2030**
+
+This repository brings together my first-year computer science lab work and professional development portfolio.
+
+## Sections
+- [Linux](./Linux/) — system exploration and Linux command documentation
+- [ShellScripts](./ShellScripts/) — beginner shell automation scripts
+- [API](./API/) — API response examples and REST API notes
+- [Portfolio](./Portfolio/) — resume and semester-wise learning roadmap
+- [Screenshots](./Screenshots/) — evidence of profile setup and project work
+
+## Portfolio website
+[Visit My Portfolio Website](https://khoushalgour.github.io/DeveloperPortfolio/)
+
+## Profiles
+- GitHub: `https://github.com/khoushalgour`
+- LinkedIn: `https://www.linkedin.com/in/khoushal-gour-32330a319`
+
+
