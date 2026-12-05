@@ -1,0 +1,31 @@
+
+===== DATE AND TIME =====
+Fri Dec  4 23:32:05 IST 2026
+
+===== USER =====
+admin
+uid=197608(admin) gid=197121 groups=197121
+
+===== HOSTNAME =====
+DESKTOP-U1OKGU7
+
+===== OPERATING SYSTEM =====
+MINGW64_NT-10.0-26300 DESKTOP-U1OKGU7 3.6.10-5a1665c8.x86_64 2026-09-28 10:40 UTC x86_64 Msys
+
+===== KERNEL =====
+MINGW64_NT-10.0-26300 3.6.10-5a1665c8.x86_64 x86_64 Msys
+
+===== UPTIME =====
+
+===== CURRENT DIRECTORY =====
+/c/Users/admin/Desktop/CSE103_LAB/capstone/DeveloperPortfolio
+
+===== DISK SPACE =====
+Filesystem      Size  Used Avail Use% Mounted on
+C:              238G  110G  128G  47% /c
+
+===== MEMORY =====
+'free' command unavailable
+
+===== NETWORK INTERFACES =====
+'ip' command unavailable
